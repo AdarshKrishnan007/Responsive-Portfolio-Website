@@ -1,0 +1,31 @@
+[
+  {
+    "id": "1",
+    "title": "AI BASED FITNESS GAME IN REAL TIME POSE DETECTION",
+    "shortDesc": "A web game that encourages and motivates the people to do workouts in fun way ",
+    "fullDesc": " An interactive fitness web app that uses real-time AI movement tracking to make workouts engaging. Built using react.js and uses TensorFlow.js library for pose detection via webcam, and Flask + MongoDB for user login, workout logging, XP-based level ups, and leaderboards. Includes posture correction using OpenCV and motivational audio feedback to promote consistent and fun home workouts.",
+    "image": "/images/ai-based game.png",
+    "link": "https://ai-based-fitness-game.netlify.app/"
+  },
+  {
+    "id": "2",
+    "title": "BONE CANCER DETECTION SYSTEM (GROUP PROJECT)",
+    "shortDesc": "Predict the detection cancerous bones X rays using Random forest and SVM ML Algorithms. Comparing the accuracy of it ",
+    "fullDesc": "Worked as part of a team to build a machine learning system for detecting cancerous tumors in X-ray images of the humerus bone. Contributed to data collection, image testing, and preprocessing tasks using OpenCV. Explored key concepts like Canny edge detection, feature extraction, and observed comparisons between SVM and Random Forest models. Focused on understanding medical image classification, assisting with result analysis, and learning from the ML team's model accuracy evaluations.",
+    "image": "/images/bone-cancer-detection.jpg",
+    "screenshots": [
+      "/images/picture1.png",
+      "/images/picture2.png",
+      "/images/Picture3.png",
+      "/images/Picture4.png"
+    ]
+  },
+  {
+    "id": "3",
+    "title": "COLLABBOARD: REAL-TIME WHITEBOARD (IN PROGRESS)",
+    "shortDesc": "UI-ready whiteboard & task app for teams, with real-time features coming soon.",
+    "fullDesc": "A collaborative UI project for remote teams to brainstorm and manage tasks visually. Built using React and custom CSS, it features drag-and-drop sticky notes and a clean Kanban layout. Real-time collaboration, WebSocket integration, and database support are under development.",
+    "image": "/images/picture5.png",
+    "link": "https://collabboard-ui-preview.app"
+  }
+]
